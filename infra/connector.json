@@ -1,0 +1,15 @@
+{
+  "name": "shadowbase-source",
+  "config": {
+    "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+    "database.hostname": "source-db",
+    "database.port": "5432",
+    "database.user": "postgres",
+    "database.password": "postgres",
+    "database.dbname": "shop",
+    "topic.prefix": "prod",
+    "plugin.name": "pgoutput",
+    "slot.name": "shadowbase_slot",
+    "table.include.list": "public.orders"
+  }
+}
